@@ -1,0 +1,153 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- About Hero -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h1 class="display-4 fw-bold text-success mb-4">About NutriAI</h1>
+                <p class="lead">Empowering healthier lives through AI-powered nutrition and wellness solutions.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Mission Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h2 class="fw-bold mb-4">Our Mission</h2>
+                <p class="lead">At NutriAI, we believe that everyone deserves access to personalized, science-backed nutrition advice that fits their unique lifestyle and health goals.</p>
+                <p>Our mission is to make professional nutrition guidance accessible, affordable, and convenient through the power of artificial intelligence. We combine cutting-edge technology with evidence-based nutritional science to help you make better food choices and develop sustainable healthy habits.</p>
+            </div>
+            <div class="col-lg-6">
+                <img src="{{ url_for('static', filename='images/nutri1.jpg') }}" alt="Healthy eating" class="img-fluid rounded-3 shadow">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- How It Works -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">How NutriAI Works</h2>
+            <p class="lead">Our AI-powered platform makes personalized nutrition simple and effective</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="bg-success bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                                <i class="fas fa-brain fa-lg text-success"></i>
+                            </div>
+                            <h4 class="mb-0">AI-Powered Analysis</h4>
+                        </div>
+                        <p>Our advanced algorithms analyze your profile, preferences, and goals to provide personalized recommendations.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="bg-success bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                                <i class="fas fa-utensils fa-lg text-success"></i>
+                            </div>
+                            <h4 class="mb-0">Personalized Meal Plans</h4>
+                        </div>
+                        <p>Get customized meal plans tailored to your dietary needs, preferences, and health objectives.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="bg-success bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                                <i class="fas fa-comments fa-lg text-success"></i>
+                            </div>
+                            <h4 class="mb-0">24/7 AI Assistant</h4>
+                        </div>
+                        <p>Chat with our AI nutritionist anytime to get answers to your nutrition questions and receive guidance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Team Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Our Team</h2>
+            <p class="lead">Meet the experts behind NutriAI</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                    <div class="team-img-container" style="height: 250px; overflow: hidden; background-color: #f8f9fa;">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" 
+                             class="w-100 h-100" 
+                             alt="Dr. Sarah Johnson - Chief Nutritionist" 
+                             style="object-fit: cover; object-position: center 30%;">
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="card-title mb-1">Dr. Sarah Johnson</h5>
+                        <p class="text-muted mb-3">Chief Nutritionist</p>
+                        <p class="card-text">Registered Dietitian with 10+ years of clinical experience in nutritional counseling.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                    <div class="team-img-container" style="height: 250px; overflow: hidden; background-color: #f8f9fa;">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" 
+                             class="w-100 h-100" 
+                             alt="Michael Chen - AI Specialist" 
+                             style="object-fit: cover; object-position: center 20%;">
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="card-title mb-1">Michael Chen</h5>
+                        <p class="text-muted mb-3">AI/ML Engineer</p>
+                        <p class="card-text">Machine learning specialist focused on developing our AI nutrition algorithms.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                    <div class="team-img-container" style="height: 250px; overflow: hidden; background-color: #f8f9fa;">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" 
+                             class="w-100 h-100" 
+                             alt="Emily Rodriguez - Fitness Expert" 
+                             style="object-fit: cover; object-position: center 30%;">
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="card-title mb-1">Emily Rodriguez</h5>
+                        <p class="text-muted mb-3">Wellness Coach</p>
+                        <p class="card-text">Certified health coach helping users achieve their wellness goals through sustainable habits.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-5 bg-success text-white">
+    <div class="container text-center">
+        <h2 class="mb-4">Ready to Start Your Health Journey?</h2>
+        <p class="lead mb-4">Join NutriAI today and experience the power of personalized nutrition.</p>
+        {% if current_user.is_authenticated %}
+            <a href="/ai-chat" class="btn btn-light btn-lg px-4">Chat with AI</a>
+        {% else %}
+            <a href="/register" class="btn btn-light btn-lg px-4 me-2">Get Started Free</a>
+            <a href="/login" class="btn btn-outline-light btn-lg px-4">Login</a>
+        {% endif %}
+    </div>
+</section>
+{% endblock %}

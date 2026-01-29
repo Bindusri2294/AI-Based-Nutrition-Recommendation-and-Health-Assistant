@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section py-5 bg-light">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold text-success mb-4">Your Personal AI Nutritionist</h1>
+                <p class="lead mb-4">Get personalized meal plans, nutrition advice, and health recommendations powered by artificial intelligence.</p>
+                {% if current_user.is_authenticated %}
+                    <a href="/ai-chat" class="btn btn-success btn-lg me-3">Start Chat with AI</a>
+                    <a href="/profile" class="btn btn-outline-success btn-lg">My Profile</a>
+                {% else %}
+                    <a href="/register" class="btn btn-success btn-lg me-3">Get Started</a>
+                    <a href="/login" class="btn btn-outline-success btn-lg">Login</a>
+                {% endif %}
+            </div>
+            <div class="col-lg-6">
+                <img src="{{ url_for('static', filename='images/nutri3.jpg') }}" alt="Healthy Food" class="img-fluid rounded-3 shadow">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">How It Works</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="bg-success bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                            <i class="fas fa-user-plus fa-2x text-success"></i>
+                        </div>
+                        <h4>1. Create Profile</h4>
+                        <p>Sign up and tell us about your health goals, dietary preferences, and lifestyle.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="bg-success bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                            <i class="fas fa-utensils fa-2x text-success"></i>
+                        </div>
+                        <h4>2. Get Recommendations</h4>
+                        <p>Receive personalized meal plans and nutrition advice based on your profile.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="bg-success bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                            <i class="fas fa-robot fa-2x text-success"></i>
+                        </div>
+                        <h4>3. Chat with AI</h4>
+                        <p>Get instant answers to your nutrition questions from our AI assistant.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-5 bg-success text-white">
+    <div class="container text-center">
+        <h2 class="mb-4">Ready to Transform Your Health?</h2>
+        <p class="lead mb-4">Join thousands of users who have improved their nutrition with our AI-powered platform.</p>
+        {% if current_user.is_authenticated %}
+            <a href="/ai-chat" class="btn btn-light btn-lg px-4">Start Chatting Now</a>
+        {% else %}
+            <a href="/register" class="btn btn-light btn-lg px-4 me-2">Get Started Free</a>
+            <a href="/about" class="btn btn-outline-light btn-lg px-4">Learn More</a>
+        {% endif %}
+    </div>
+</section>
+{% endblock %}
